@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.nullorbital.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["VexBotCommandInvoker"],
+  "injectors": { "defaultRequire": 1 }
+}
